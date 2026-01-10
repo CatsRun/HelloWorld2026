@@ -8,9 +8,11 @@ A simple hello world program as an example of how to print to a webpage.
 
 Steps to build and/or run the software:
 
-1. Create a new html file
-2. populate code
-3. run with Live Server
+1. Create a new folder/directory
+2. Create a new html file
+3. Link to GitHub repository
+4. Populate code
+5. Run with Live Server
 
 Instructions for using the software:
 
