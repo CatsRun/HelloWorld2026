@@ -1,6 +1,6 @@
 # HelloWorld2026
 
-Simple hello world program as an example of how to print to a website.
+A simple hello world program as an example of how to print to a webpage.
 
 ## Instructions for Build and Use
 
@@ -8,14 +8,14 @@ Simple hello world program as an example of how to print to a website.
 
 Steps to build and/or run the software:
 
-1. First step here
-2.
-3.
+1. Create a new html file
+2. populate code
+3. run with Live Server
 
 Instructions for using the software:
 
 1. Open file
-2. Use 'Go Live' to view web page
+2. Use Live Server to view web page
 3.
 
 ## Development Environment
@@ -32,7 +32,7 @@ To recreate the development environment, you need the following software and/or 
 
 I found these websites useful in developing this software:
 
-* [Website Title](Link)
+* [W3schools](https://www.w3schools.com/html/)
 *
 *
 
@@ -40,6 +40,6 @@ I found these websites useful in developing this software:
 
 The following items I plan to fix, improve, and/or add to this project in the future:
 
-* [ ] First thing here
+* [ ] This is an example prorgam. I will not be updating it.
 * [ ]
 * [ ]
