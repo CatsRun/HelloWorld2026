@@ -4,7 +4,7 @@ A simple hello world program as an example of how to print to a webpage.
 
 ## Instructions for Build and Use
 
-[Software Demo]([https://youtu.be/Fw_vAQE0dvo])
+[Software Demo](https://youtu.be/Fw_vAQE0dvo)
 
 Steps to build and/or run the software:
 
